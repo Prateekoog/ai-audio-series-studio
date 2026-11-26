@@ -1,0 +1,13 @@
+# secrets: never commit the real key
+.env
+
+# python
+.venv/
+__pycache__/
+*.pyc
+
+# mac
+.DS_Store
+
+# generated audio segments (re-created by make_audio.py); the final audio/ep1.wav is committed
+cache/audio/
