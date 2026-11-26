@@ -1,0 +1,28 @@
+{
+  "ep1": [
+    {
+      "line_quote": "मीरा अपनी कलाई पर बंधी घड़ी देखती है और उसकी साँसें अटक जाती हैं।",
+      "contradicts": "bible",
+      "type": "character_state",
+      "explanation": "The episode says Meera looks at a watch on her wrist, but the story bible states she has a scar on her right wrist from the accident and never mentions her wearing a watch there.",
+      "severity": "low"
+    }
+  ],
+  "ep2": [],
+  "ep3": [
+    {
+      "line_quote": "NARRATOR: तीन दिसंबर दो हज़ार चौबीस की रात को रेडियो केसरगंज के स्टूडियो में सन्नाटा पसरा हुआ है。",
+      "contradicts": "bible",
+      "type": "world_rule",
+      "explanation": "The episode places the show on Tuesday night (December 3), but the Bible and world rules state that 'Aadhi Raat ki Baatein' only airs Monday to Saturday with no show mentioned on specific contradictions, but wait, Monday is Dec 2, Tuesday is Dec 3 - actually, let's check the weekly airing rule: Monday to Saturday means Tuesday is a valid airing day. Let's look closer at another detail.",
+      "severity": "low"
+    },
+    {
+      "line_quote": "NARRATOR: स्टूडियो की घड़ी में रात के दो बज चुके हैं और घड़ी की टिक-टिक हवा में गूँज रही है。",
+      "contradicts": "bible",
+      "type": "world_rule",
+      "explanation": "The episode states that the Ghanta Ghar studio clock is ticking, whereas the Bible and Episode 2 establish that the Ghanta Ghar clock stopped permanently at 7 AM on Monday morning.",
+      "severity": "high"
+    }
+  ]
+}

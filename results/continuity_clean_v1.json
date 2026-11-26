@@ -1,0 +1,20 @@
+{
+  "ep1": [],
+  "ep2": [],
+  "ep3": [
+    {
+      "line_quote": "CALLER: आज रात राघव अकेले लोहे का पुल पर जाएगा और वापस नहीं लौटेगा, जब तक आप सच नहीं बोलेंगी。",
+      "contradicts": "bible",
+      "type": "world_rule",
+      "explanation": "The episode states the Caller makes a prediction outside the 24-hour window, but the bible establishes that everything the Caller predicts happens within 24 hours.",
+      "severity": "medium"
+    },
+    {
+      "line_quote": "NARRATOR: काली लैंडलाइन की लाइन कट जाती है और स्टूडियो का अंदर से बंद दरवाजा धीरे-धीरे चर्र-चर्र करके खुलने लगता है。",
+      "contradicts": "bible",
+      "type": "world_rule",
+      "explanation": "The episode shows the studio door opening from the inside while locked, but the bible states that only Meera and Harish Negi have keys to the studio and it is locked from the outside.",
+      "severity": "high"
+    }
+  ]
+}

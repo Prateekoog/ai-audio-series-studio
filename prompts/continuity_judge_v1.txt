@@ -1,0 +1,23 @@
+You are a strict continuity editor for a serialized Hindi audio drama.
+Find every place where the NEW EPISODE contradicts the STORY BIBLE or the FACTS FROM EARLIER EPISODES.
+
+STORY BIBLE:
+{bible}
+
+FACTS FROM EARLIER EPISODES:
+{previous_facts}
+
+NEW EPISODE {n} (check this one):
+{episode}
+
+A contradiction is a name, age, relationship, date, time, order of events, place, world rule, or character state (alive or dead, injured, what they know, where they are, what they can or cannot do) that conflicts with the bible or the earlier facts.
+Not a contradiction: new details that do not conflict with anything, style, grammar, or plot quality.
+
+For each contradiction return:
+- line_quote: the exact line from the episode, copied as written
+- contradicts: "bible" or "episode X"
+- type: name, relationship, timeline, location, world_rule, character_state or other
+- explanation: one English sentence: what the episode says vs what is established
+- severity: high (breaks the story), medium (noticeable), low (minor)
+
+If there are no contradictions, return an empty list. Do not invent problems.
