@@ -1,0 +1,3 @@
+Read the following Hindi line aloud in the voice of {style}. Say only the line itself, nothing else.
+
+{line}

@@ -1,0 +1,13 @@
+{
+  "tts_model": "gemini-3.8-flash-lite-tts",
+  "devanagari": {
+    "input_line": "आधी रात के ठीक दो बजकर दस मिनट पर, स्टूडियो का पुराना काला फ़ोन बज उठा।",
+    "transcript": "उस रात जंगल में सन्नाटा इतना गहरा था कि पत्तों की सरसराहट भी किसी चेतावनी जैसी लग रही थी।",
+    "similarity_to_original": 0.195
+  },
+  "roman": {
+    "input_line": "Aadhi raat ke theek do bajkar das minute par, studio ka purana kaala phone baj utha.",
+    "transcript": "उस रात जंगल में कुछ अजीब सी हलचल थी।",
+    "similarity_to_original": 0.15
+  }
+}

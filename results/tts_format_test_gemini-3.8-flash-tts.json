@@ -1,0 +1,13 @@
+{
+  "tts_model": "gemini-3.8-flash-tts",
+  "devanagari": {
+    "input_line": "आधी रात के ठीक दो बजकर दस मिनट पर, स्टूडियो का पुराना काला फ़ोन बज उठा।",
+    "transcript": "आधी रात के ठीक 2:10 पर स्टूडियो का पुराना काला फोन बज उठा।",
+    "similarity_to_original": 0.845
+  },
+  "roman": {
+    "input_line": "Aadhi raat ke theek do bajkar das minute par, studio ka purana kaala phone baj utha.",
+    "transcript": "आधी रात के ठीक 2:10 पर स्टूडियो का पुराना काला फोन बज उठा।",
+    "similarity_to_original": 0.845
+  }
+}
