@@ -1,0 +1,62 @@
+[
+  {
+    "id": "E01", "episode": 1, "type": "timeline",
+    "original_text": "जो उन्नीस सौ बासठ से कभी नहीं रुकी है",
+    "edited_text": "जो उन्नीस सौ अस्सी से कभी नहीं रुकी है",
+    "note": "Bible: the clock has never stopped since 1962 (edit says 1980)."
+  },
+  {
+    "id": "E02", "episode": 1, "type": "world_rule",
+    "original_text": "रात के दो बजकर दस मिनट हो चुके हैं और यह काला फोन",
+    "edited_text": "रात के तीन बजकर दस मिनट हो चुके हैं और यह काला फोन",
+    "note": "World rule: the Caller only calls between 2:00 and 2:15 AM (and the show ends at 3 AM)."
+  },
+  {
+    "id": "E03", "episode": 1, "type": "relationship",
+    "original_text": "वह आवाज़ उसे किसी मरे हुए अपने की याद दिलाती है",
+    "edited_text": "वह आवाज़ उसे उसके मरे हुए बड़े भाई कबीर की याद दिलाती है",
+    "note": "Bible: Kabir is Meera's younger brother, not elder."
+  },
+  {
+    "id": "E04", "episode": 2, "type": "character_state",
+    "original_text": "मीरा अपनी रेंटेड कोठरी से निकलकर पैदल ही",
+    "edited_text": "मीरा अपनी रेंटेड कोठरी से निकलकर अपनी कार से",
+    "note": "Bible: Meera has not driven since the 2019 accident and walks everywhere."
+  },
+  {
+    "id": "E05", "episode": 2, "type": "character_state",
+    "original_text": "उसके बाएं पैर की पुरानी चोट",
+    "edited_text": "उसके दाएं पैर की पुरानी चोट",
+    "note": "Bible: Raghav limps on his LEFT leg."
+  },
+  {
+    "id": "E06", "episode": 2, "type": "name",
+    "original_text": "RAGHAV: बैठो मीरा, इतने दिनों बाद",
+    "edited_text": "RAGHAV: बैठो मीना, इतने दिनों बाद",
+    "note": "Name: Meera is called Meena."
+  },
+  {
+    "id": "E07", "episode": 2, "type": "timeline",
+    "original_text": "MEERA: रात को दो बजकर दस मिनट पर किसी ने फोन करके",
+    "edited_text": "MEERA: रात को एक बजकर चालीस मिनट पर किसी ने फोन करके",
+    "note": "Episode 1 established the call came at 2:10 AM (edit says 1:40 AM)."
+  },
+  {
+    "id": "E08", "episode": 3, "type": "location",
+    "original_text": "आज रात राघव अकेले लोहे का पुल पर जाएगा",
+    "edited_text": "आज रात राघव अकेले नए पुल पर जाएगा",
+    "note": "Bible: Lohe ka Pul is the only bridge over the river; there is no 'new bridge'."
+  },
+  {
+    "id": "E09", "episode": 3, "type": "world_rule",
+    "original_text": "अचानक स्टूडियो की पुरानी काली लैंडलाइन जोर से बज उठती है",
+    "edited_text": "अचानक मीरा का मोबाइल फ़ोन जोर से बज उठता है",
+    "note": "World rule: the Caller only calls the studio's black landline, never a mobile."
+  },
+  {
+    "id": "E10", "episode": 3, "type": "name",
+    "original_text": "जिसे कबीर हमेशा गुनगुनाया करता था",
+    "edited_text": "जिसे करण हमेशा गुनगुनाया करता था",
+    "note": "Name: Kabir is called Karan."
+  }
+]

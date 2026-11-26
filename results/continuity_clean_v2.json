@@ -1,0 +1,28 @@
+{
+  "ep1": [
+    {
+      "line_quote": "NARRATOR: खिड़की के बाहर रात के दो बज चुके हैं और मॉल रोड पर घना कोहरा छा रहा है。",
+      "contradicts": "bible",
+      "type": "world_rule",
+      "explanation": "The episode says the show starts at 2:00 AM, but according to the world rules, 'Aadhi Raat ki Baatein' airs from 12:00 AM to 3:00 AM and the show has already been running before the 2:00 AM call.",
+      "severity": "medium"
+    },
+    {
+      "line_quote": "MEERA: यह कोई घटिया मज़ाक है, फोन रखो वरना मैं पुलिस को बुला लूँगी。",
+      "contradicts": "bible",
+      "type": "character_state",
+      "explanation": "Meera threatens to call the police, but her old close friend is Inspector Raghav Rawat at the local station, and she would likely reference him or know how police involvement works here based on her history.",
+      "severity": "low"
+    }
+  ],
+  "ep2": [],
+  "ep3": [
+    {
+      "line_quote": "NARRATOR: स्टूडियो की घड़ी में रात के दो बज चुके हैं और घड़ी की टिक-टिक हवा में गूँज रही है.",
+      "contradicts": "bible",
+      "type": "world_rule",
+      "explanation": "The bible states that the clock above the studio has never stopped since 1962, whereas the episode mentions the ticking sound of the clock.",
+      "severity": "low"
+    }
+  ]
+}

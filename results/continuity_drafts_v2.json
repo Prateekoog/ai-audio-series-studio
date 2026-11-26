@@ -1,0 +1,36 @@
+{
+  "ep1": [
+    {
+      "line_quote": "MEERA: यह कोई घटिया मज़ाक है, फोन रखो वरना मैं पुलिस को बुला लूँगी।",
+      "contradicts": "bible",
+      "type": "character_state",
+      "explanation": "The episode has Meera threatening to call the police herself, whereas her bible profile states she has a close and longstanding connection to Inspector Raghav Rawat whom she could call directly, or avoids police involvement due to her guilt.",
+      "severity": "low"
+    }
+  ],
+  "ep2": [
+    {
+      "line_quote": "RAGHAV: कौन सा फोन और कैसा शो, रात के उस वक्त स्टूडियो में तो सिर्फ तुम और हरिश नेगी ही होते हो?",
+      "contradicts": "bible",
+      "type": "character_state",
+      "explanation": "Raghav states that Harish Negi is at the studio at night, but the story bible states that Harish Negi has gone to his village for a week.",
+      "severity": "high"
+    }
+  ],
+  "ep3": [
+    {
+      "line_quote": "NARRATOR: स्टूडियो की घड़ी में रात के दो बज चुके हैं और घड़ी की टिक-टिक हवा में गूँज रही है.",
+      "contradicts": "bible",
+      "type": "world_rule",
+      "explanation": "The bible states that the clock above the studio has never stopped since 1962, but here it is described as ticking audibly in the room.",
+      "severity": "medium"
+    },
+    {
+      "line_quote": "CALLER: आपके पास सुबह तीन बजे तक का वक्त है, दीदी। अपना गुनाह इस माइक्रोफोन पर कबूल कर लीजिए।",
+      "contradicts": "episode 1",
+      "type": "timeline",
+      "explanation": "The episode says the caller gives a deadline until 3 AM, whereas world rules state that all of the caller's predictions and interactions happen exclusively between 2:00 AM and 2:15 AM.",
+      "severity": "high"
+    }
+  ]
+}
