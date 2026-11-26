@@ -147,7 +147,7 @@ the same test on `gemini-3.8-flash-lite-tts`, with the style instruction and the
 **0.195 / 0.150**. The model *improvised a different sentence* instead of reading the line. That's why `make_audio.py`
 sends each line as its own verbatim text part and puts the style direction in `speech_metadata` (next section).
 
-### 5. Episode 1 audio QA ([`results/ep1_audio_check.json`](results/ep1_audio_check.json))
+### 5. Episode 1 audio QA ([`results/ep1_audio_check_gemini-3.8-flash-lite-tts.json`](results/ep1_audio_check_gemini-3.8-flash-lite-tts.json))
 
 `make_audio.py` transcribes the finished `ep1.wav` and compares it with the script. Results: **2.92 min** of audio from
 **5 TTS requests** (20 speaker turns), **0.964** transcript-vs-script similarity, and no speaker tags read aloud.

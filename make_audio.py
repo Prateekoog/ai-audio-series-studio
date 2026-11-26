@@ -75,7 +75,7 @@ expected = " ".join(t for _, t in turns)
 check = {"tts_model": config.TTS_MODEL, "segments": len(scenes), "turns": len(turns), "minutes": round(seconds / 60, 2),
          "similarity_transcript_vs_script": round(difflib.SequenceMatcher(None, squash(heard), squash(expected)).ratio(), 3),
          "speaker_tags_heard": [s for s in config.VOICES if s in heard], "transcript": heard}
-(config.RESULTS_DIR / f"ep{EPISODE}_audio_check.json").write_text(json.dumps(check, ensure_ascii=False, indent=2))
+(config.RESULTS_DIR / f"ep{EPISODE}_audio_check_{config.TTS_MODEL}.json").write_text(json.dumps(check, ensure_ascii=False, indent=2))
 print(f"QA: transcript vs script similarity = {check['similarity_transcript_vs_script']}, "
       f"speaker tags heard = {check['speaker_tags_heard'] or 'none'}")
 
