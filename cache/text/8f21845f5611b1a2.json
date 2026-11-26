@@ -1,0 +1,7 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "prompt": "In one short line, greet a new Hindi audio-drama pipeline.",
+  "schema": null,
+  "run": 0,
+  "text": "*Namaste*, new pipeline—let the Hindi audio-drama magic begin!"
+}
