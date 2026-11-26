@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "title": {"type": "string"},
+    "script": {"type": "string"},
+    "facts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "fact": {"type": "string"},
+          "type": {"type": "string", "enum": ["name", "relationship", "timeline", "location", "world_rule", "character_state", "other"]}
+        },
+        "required": ["fact", "type"]
+      }
+    }
+  },
+  "required": ["title", "script", "facts"]
+}

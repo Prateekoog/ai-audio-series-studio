@@ -1,0 +1,22 @@
+[
+  {
+    "fact": "The Ghanta Ghar clock stopped at exactly 7 AM on Monday 2 December 2024, causing a stir in Kesarganj.",
+    "type": "world_rule"
+  },
+  {
+    "fact": "Meera walked to the Kesarganj police station and met Inspector Raghav Rawat for the first time in years.",
+    "type": "relationship"
+  },
+  {
+    "fact": "Raghav checked the station's call log and confirmed there was no incoming call recorded at 2:10 AM on the studio landline.",
+    "type": "other"
+  },
+  {
+    "fact": "Raghav agreed to visit the Radio Kesarganj studio during Meera's night shift to protect her.",
+    "type": "character_state"
+  },
+  {
+    "fact": "Raghav revealed to Meera as she was leaving that he knew since 2019 that there were no truck tyre marks at the accident site.",
+    "type": "timeline"
+  }
+]

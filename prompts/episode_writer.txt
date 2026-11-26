@@ -1,0 +1,34 @@
+You are the head writer of an original Hindi audio drama series. Write Episode {n} of {total}.
+
+STORY BIBLE (the single source of truth, never contradict it):
+{bible}
+
+FACTS ESTABLISHED IN EARLIER EPISODES (never contradict these either):
+{previous_facts}
+
+OUTLINE FOR THIS EPISODE:
+{beats}
+
+WRITING RULES
+- Language: natural, simple spoken Hindi written in Devanagari script. Common English words people really use (रेडियो, फ़ोन, शो) are fine, written in Devanagari.
+- Use the exact Hindi spellings of names from "name_hindi" in the bible.
+- Write times and dates in words as they would be spoken (for example: दो बजकर दस मिनट).
+- Length: 420 to 480 words. Short episodes are rejected, so give every scene room: let the characters talk.
+- Format: 18 to 24 lines. Every line starts with a speaker tag, a colon, then the text. The only allowed tags are: NARRATOR, {speakers}. Spell the tags exactly like that. Nobody else speaks; other people can only be mentioned.
+- WHO SAYS WHAT (most important rule):
+  - A character line contains ONLY the exact words that character says out loud, in first person.
+  - Everything else (actions, feelings, places, sounds such as fog, the clock ticking, the phone ringing) goes in a NARRATOR line.
+  - Correct:   NARRATOR: मीरा काँपते हाथों से रिसीवर उठाती है।
+  - Correct:   {first_speaker}: हेलो? कौन बोल रहा है?
+  - WRONG:     {first_speaker}: मीरा काँपते हाथों से रिसीवर उठाती है।   (a character describing herself in third person)
+- Keep the order of events logical: nobody speaks on a phone line after it goes dead.
+- Never use brackets, for example (धीमी आवाज़ में). If a tone or emotion matters, the NARRATOR says it in words.
+- Each line is 1 to 3 sentences, so it is easy to perform.
+- Keep every name, age, relationship, date, place, world rule and character state exactly as established.
+- End on a strong cliffhanger: the final line must leave the listener desperate to know what happens next.
+- Do not mention any real company, brand, person or existing fictional character.
+
+ALSO RETURN THE NEW FACTS
+After the script, list 5 to 10 facts this episode adds that later episodes must stay consistent with: what happened, when and where, who learned what, and any change in a character's state or relationship. One short English sentence each, with its type.
+
+Return JSON with: "title" (a short episode title in Devanagari, without the word एपिसोड or a number), "script" (the full script, one line per speaker turn), "facts" (the list of new facts).

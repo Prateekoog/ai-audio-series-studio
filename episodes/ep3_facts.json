@@ -1,0 +1,26 @@
+[
+  {
+    "fact": "Raghav did not arrive at the studio and his phone remained switched off.",
+    "type": "character_state"
+  },
+  {
+    "fact": "The black landline rang at 2:05 AM on Tuesday 3 December 2024.",
+    "type": "timeline"
+  },
+  {
+    "fact": "The Caller whistled the same folk tune that Kabir used to whistle.",
+    "type": "other"
+  },
+  {
+    "fact": "The Caller predicted that Raghav would go to Lohe ka Pul tonight and not return unless Meera confessed.",
+    "type": "world_rule"
+  },
+  {
+    "fact": "Meera confessed live on air that she fell asleep at the wheel on 12 August 2019 and caused the accident.",
+    "type": "character_state"
+  },
+  {
+    "fact": "The locked studio door slowly creaked open after the call ended.",
+    "type": "location"
+  }
+]

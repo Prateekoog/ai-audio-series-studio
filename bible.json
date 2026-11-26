@@ -1,0 +1,113 @@
+{
+  "series_title": "Aadhi Raat ki Awaaz (The Midnight Voice)",
+  "series_title_hindi": "आधी रात की आवाज़",
+  "logline": "A late-night radio host in a small hill town starts getting calls on the studio's old landline from a caller who predicts the next day's events and seems to know the secret she has hidden for five years.",
+  "genre": "Mystery thriller with a supernatural edge",
+  "language": "Hindi",
+  "present_day": "Early December 2024",
+  "characters": [
+    {
+      "id": "MEERA",
+      "name": "Meera Joshi",
+      "name_hindi": "मीरा जोशी",
+      "age": 29,
+      "role": "Host of the live late-night show 'Aadhi Raat ki Baatein' (आधी रात की बातें) on Radio Kesarganj 91.4 FM",
+      "personality": "Warm, calm voice on air; sharp, sceptical and guarded off air. Makes jokes when she is nervous.",
+      "relationships": {
+        "Kabir Joshi": "her younger brother, died in 2019",
+        "Raghav Rawat": "her college senior and old close friend; they drifted apart after 2019 and have barely spoken since",
+        "Harish Negi": "station manager of Radio Kesarganj, her boss"
+      },
+      "secret": "On the night of the 2019 accident she was driving and fell asleep at the wheel. She told everyone an unknown truck hit their car.",
+      "current_state": "Lives alone in a rented room above Bisht Bakery on Mall Road. Has not driven a car since the accident and walks everywhere. Has a scar on her right wrist from the accident."
+    },
+    {
+      "id": "RAGHAV",
+      "name": "Inspector Raghav Rawat",
+      "name_hindi": "इंस्पेक्टर राघव रावत",
+      "age": 31,
+      "role": "Police inspector at Kesarganj police station",
+      "personality": "Steady, practical, speaks little, protective; avoids talking about the past.",
+      "relationships": {
+        "Meera Joshi": "two years her senior in college, old close friend; still cares about her",
+        "Kabir Joshi": "knew him well; used to play cricket with him"
+      },
+      "secret": "In 2019, as a sub-inspector, he investigated the accident, found no truck tyre marks on the road, guessed that Meera fell asleep, and closed the case as a hit-and-run by an unknown truck to protect her.",
+      "current_state": "Walks with a slight limp in his left leg from an old football injury. Lives in the police quarters near the bus stand."
+    },
+    {
+      "id": "CALLER",
+      "name": "The Caller (identity unknown)",
+      "name_hindi": "अनजान आवाज़",
+      "age": "unknown; sounds like a young man",
+      "role": "Mysterious voice that calls Meera's live show",
+      "personality": "Soft, slow and never angry. Calls Meera 'Didi' (दीदी), the way Kabir did.",
+      "relationships": {"Meera Joshi": "seems to know her intimately; identity unknown"},
+      "secret": "His identity is not revealed in season 1. His voice sounds like Kabir's.",
+      "current_state": "Only ever heard through the studio's black landline."
+    },
+    {
+      "id": "KABIR",
+      "name": "Kabir Joshi",
+      "name_hindi": "कबीर जोशी",
+      "age": "died at 19",
+      "role": "Meera's younger brother. Appears only in memories; never speaks in the present.",
+      "personality": "Cheerful and restless; always whistled an old folk tune their grandmother taught them. Called Meera 'Didi'.",
+      "relationships": {"Meera Joshi": "his elder sister"},
+      "secret": "none",
+      "current_state": "Died on 12 August 2019 in the car accident near Lohe ka Pul."
+    },
+    {
+      "id": "HARISH",
+      "name": "Harish Negi",
+      "name_hindi": "हरीश नेगी",
+      "age": 52,
+      "role": "Station manager of Radio Kesarganj. Mentioned only; does not speak in season 1.",
+      "personality": "Strict about rules, kind underneath.",
+      "relationships": {"Meera Joshi": "her boss"},
+      "secret": "none",
+      "current_state": "Has gone to his village for a week."
+    }
+  ],
+  "locations": [
+    {"name": "Kesarganj (केसरगंज)", "description": "A small fictional hill town. In December it is very cold and thick fog rolls in after midnight."},
+    {"name": "Radio Kesarganj studio", "description": "On the second floor of the old Ghanta Ghar (clock tower) building on Mall Road. Has one old black landline phone used for listener calls. The clock above the studio has never stopped since 1962."},
+    {"name": "Lohe ka Pul (लोहे का पुल)", "description": "An old iron bridge 3 km outside town; the only bridge over the Kesar river. Site of the 2019 accident."},
+    {"name": "Kesarganj police station", "description": "Next to the bus stand."},
+    {"name": "Bisht Bakery", "description": "A bakery on Mall Road; Meera lives in the rented room above it."}
+  ],
+  "world_rules": [
+    "The Caller calls only on the studio's black landline, never on a mobile phone.",
+    "The Caller calls only between 2:00 AM and 2:15 AM, while Meera's show is live.",
+    "Everything the Caller predicts happens within 24 hours.",
+    "The Caller's calls never appear in the station's call log or recordings.",
+    "'Aadhi Raat ki Baatein' airs live Monday to Saturday, 12:00 AM to 3:00 AM. There is no show on Sunday.",
+    "Only Meera and Harish Negi have keys to the studio."
+  ],
+  "timeline": [
+    "2013: Meera (18) joins Kesarganj Degree College, where Raghav (20) is two years her senior. They become close friends.",
+    "12 August 2019, around 11:40 PM: Meera is driving Kabir home from a wedding when the car hits the railing near Lohe ka Pul. Kabir (19) dies. Meera survives with a scar on her right wrist.",
+    "August 2019: Sub-Inspector Raghav Rawat handles the accident case.",
+    "October 2019: the case is closed as a hit-and-run by an unknown truck.",
+    "March 2021: Meera starts hosting 'Aadhi Raat ki Baatein'.",
+    "2023: Raghav is promoted to Inspector.",
+    "Monday 2 December 2024, 2:10 AM: the Caller calls for the first time (Episode 1)."
+  ],
+  "season_outline": [
+    {
+      "episode": 1,
+      "speakers": ["MEERA", "CALLER"],
+      "beats": "Early hours of Monday 2 December 2024, during the live show; fog outside. Meera chats with listeners through messages. At exactly 2:10 AM the black landline rings. A soft young male voice calls her 'Didi' and predicts that at exactly 7 AM this morning the Ghanta Ghar clock, which has never stopped since 1962, will stop. Meera treats it as a prank and keeps her radio voice. The Caller says he will call again tomorrow night. Cliffhanger: just before the line goes dead, he says that on the night of 12 August 2019 it was Meera who fell asleep at the wheel, something nobody knows."
+    },
+    {
+      "episode": 2,
+      "speakers": ["MEERA", "RAGHAV"],
+      "beats": "Monday 2 December 2024, afternoon. The Ghanta Ghar clock stopped at exactly 7 AM and the whole town is talking. Meera walks to Kesarganj police station to meet Inspector Raghav Rawat for the first time in years; the reunion is awkward and tense. She asks him to trace last night's 2:10 AM call. Raghav checks the station's call log with her: there was no incoming call at 2:10 AM. Meera hides what the Caller said about the accident. Raghav promises to come to the studio tonight. Cliffhanger: as she leaves, Raghav quietly says he has known since 2019 that there were no truck tyre marks on the road that night."
+    },
+    {
+      "episode": 3,
+      "speakers": ["MEERA", "CALLER"],
+      "beats": "Early hours of Tuesday 3 December 2024, during the live show. Raghav has not arrived and his phone is switched off. At 2:05 AM the black landline rings. When Meera answers, the NARRATOR describes soft humming on the line: the old folk tune Kabir used to whistle. Then the Caller speaks. Meera begs him to say who he is. He predicts that tonight Raghav will go to Lohe ka Pul and will not come back, unless Meera tells the truth on air before 3 AM. Shaking, Meera starts to confess on live radio. Cliffhanger: the Caller whispers 'Didi, turn around', and the locked studio door slowly creaks open."
+    }
+  ]
+}

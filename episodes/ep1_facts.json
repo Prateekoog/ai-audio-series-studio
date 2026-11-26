@@ -1,0 +1,22 @@
+[
+  {
+    "fact": "The black landline phone in the studio rang at exactly two बजकर दस मिनट on Monday 2 December 2024.",
+    "type": "timeline"
+  },
+  {
+    "fact": "The Caller spoke to Meera for the first time, addressing her as Didi.",
+    "type": "relationship"
+  },
+  {
+    "fact": "The Caller predicted that the Ghanta Ghar clock will stop at 7 AM on Monday morning.",
+    "type": "world_rule"
+  },
+  {
+    "fact": "The Caller revealed that Meera fell asleep at the wheel on 12 August 2019.",
+    "type": "character_state"
+  },
+  {
+    "fact": "Meera was deeply shaken and terrified by the phone call and the Caller's knowledge of her past.",
+    "type": "character_state"
+  }
+]
