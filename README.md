@@ -4,7 +4,7 @@ A small Python pipeline that **writes a serialized Hindi audio drama with an LLM
 continuity errors with an LLM-as-judge, measures that judge on planted errors, and voices Episode 1 with AI
 text-to-speech.** Plain scripts, under 400 lines of Python. No frameworks, no database.
 
-🎧 **Listen:** [`audio/ep1.wav`](audio/ep1.wav) · Episode 1 of *आधी रात की आवाज़ (The Midnight Voice)*, 2.9 min, 3 AI voices (narrator, Meera, the Caller)
+🎧 **Listen:** [`audio/ep1.wav`](audio/ep1.wav) · Episode 1 of *आधी रात की आवाज़ (The Midnight Voice)*, 2.8 min, 3 AI voices (narrator, Meera, the Caller)
 
 ---
 
@@ -147,10 +147,13 @@ the same test on `gemini-3.8-flash-lite-tts`, with the style instruction and the
 **0.195 / 0.150**. The model *improvised a different sentence* instead of reading the line. That's why `make_audio.py`
 sends each line as its own verbatim text part and puts the style direction in `speech_metadata` (next section).
 
-### 5. Episode 1 audio QA ([`results/ep1_audio_check_gemini-3.8-flash-lite-tts.json`](results/ep1_audio_check_gemini-3.8-flash-lite-tts.json))
+### 5. Episode 1 audio QA ([`results/ep1_audio_check_gemini-3.8-flash-tts.json`](results/ep1_audio_check_gemini-3.8-flash-tts.json))
 
-`make_audio.py` transcribes the finished `ep1.wav` and compares it with the script. Results: **2.92 min** of audio from
-**5 TTS requests** (20 speaker turns), **0.964** transcript-vs-script similarity, and no speaker tags read aloud.
+`make_audio.py` transcribes the finished `ep1.wav` and compares it with the script. Results with `gemini-3.8-flash-tts`:
+**2.75 min** of audio from **5 TTS requests** (20 speaker turns), **0.955** transcript-vs-script similarity, and no
+speaker tags read aloud. The earlier Lite TTS render
+([`results/ep1_audio_check_gemini-3.8-flash-lite-tts.json`](results/ep1_audio_check_gemini-3.8-flash-lite-tts.json))
+scored 0.964, so the full model is slightly less word-exact on this check, which measures intelligibility, not acting.
 
 ## How to run
 
@@ -177,8 +180,8 @@ calls**. Only `make_audio.py` calls the API again, because the audio-segment cac
 - Text (writer and judge): `gemini-3.5-flash-lite`. The newest Flash model (`gemini-3.8-flash`) allows only 20 requests
   a day on the free tier; this project needs about 50, and failed requests count too.
 - TTS: plain `generateContent` on the `v1beta` endpoint (the stable `v1` endpoint doesn't serve any TTS model).
-  The script-format test used `gemini-3.8-flash-tts`. Its free tier allows only 10 requests a day, so the episode
-  audio uses `gemini-3.8-flash-lite-tts`, which has its own quota.
+  The script-format test and the episode audio both use `gemini-3.8-flash-tts` (free tier: 10 requests a day).
+  An earlier render with `gemini-3.8-flash-lite-tts` is kept as a QA comparison.
 - Transcription checks: `gemini-3.5-transcribe`.
 
 ## Limitations
@@ -191,7 +194,7 @@ calls**. Only `make_audio.py` calls the API again, because the audio-segment cac
 - **Strict matching:** if the judge finds an error but quotes a different line, it counts as a miss (E03 in v1).
 - **Facts are self-reported** by the writer model and can be incomplete. The judge sees those facts, not the full text of earlier episodes.
 - **Free-tier limits** decided the model choice (Flash-Lite as writer and judge). A stronger judge would likely do better.
-- **Audio:** made with the Lite TTS model (free-tier quota). Pauses between scenes are fixed, and there's no music or sound
+- **Audio:** Pauses between scenes are fixed, and there's no music or sound
   effects. The Lite TTS model improvises when instructions are mixed into the text (section 4). The audio QA score
   measures intelligibility, not acting quality, so a human should still listen. The TTS endpoint is `v1beta`.
 
@@ -201,7 +204,7 @@ calls**. Only `make_audio.py` calls the API again, because the audio-segment cac
 - Majority vote or union across runs (merging 3 runs already reached 8/10), or a stronger judge model.
 - A two-pass judge: first pull every factual claim out of the episode, then check each claim against the bible.
 - Give the judge the full text of earlier episodes, not only the extracted facts.
-- Sound design: ambience and effects. Re-render the audio with the full `gemini-3.8-flash-tts` model once quota allows (one line in `config.py`).
+- Sound design: ambience and effects.
 
 ## Project structure
 

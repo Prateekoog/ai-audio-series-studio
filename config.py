@@ -9,9 +9,8 @@ ROOT = Path(__file__).parent
 # (hit in Phase 0) and this project needs ~50. So we use Flash-Lite, which has its own quota.
 # Override for one run without editing code: TEXT_MODEL=gemini-3.8-flash python check_setup.py
 TEXT_MODEL = os.getenv("TEXT_MODEL", "gemini-3.5-flash-lite")
-# TTS: gemini-3.8-flash-tts allows only 10 requests/day on the free tier (hit in Phase 4; the format test in
-# results/tts_format_test.json was made with it). Episode audio uses the Flash-Lite TTS model, which has its own quota.
-TTS_MODEL = "gemini-3.8-flash-lite-tts"
+# TTS: the full Flash TTS model (free tier: 10 requests/day). The earlier Lite TTS render is kept in results/ for comparison.
+TTS_MODEL = "gemini-3.8-flash-tts"
 TRANSCRIBE_MODEL = "gemini-3.5-transcribe"    # speech-to-text, only used to check TTS output
 API_VERSION = "v1"          # stable endpoint, used for text
 TTS_API_VERSION = "v1beta"  # TTS/transcribe models are only served here; still plain generateContent
